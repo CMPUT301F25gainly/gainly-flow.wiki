@@ -12,26 +12,26 @@ Question 2: What will you do?	I will do part 2. User Interface Mockups and Story
 Question 3: What is blocking you?	Nothing        
                      
 Tianyang          
-Question 1: What have you been doing? Nothing
-Question 2: What will you do? I will do the part 3: Object-Oriented Analysis
-Question 3: What is blocking you? Nothing 
-
-Louis Lam
-Question 1: What have you been doing? Nothing
-Question 2: What will you do? 2. User Interface Mockups and Storyboard Sequences
-Question 3: What is blocking you? Nothing yet
-
-Ilhamoddin Arbabzada
-Question 1: What have you been doing? nothing
-Question 2: What will you do? part1-story points(risk level)
-Question 3: What is blocking you? N/A
-
-Jason Chang
-Question 1: What have you been doing? Nothing
-Question 2: What will you do? I will do the part 1: Product Backlog
-Question 3: What is blocking you? Nothing 
-
-Eshaan Krishna
-Question 1: What have you been doing? nothing
-Question 2: What will you do? part3 - Object-Oriented Analysis
-Question 3: What is blocking you? Nothing 
+Question 1: What have you been doing? Nothing          
+Question 2: What will you do? I will do the part 3: Object-Oriented Analysis          
+Question 3: What is blocking you? Nothing             
+        
+Louis Lam           
+Question 1: What have you been doing? Nothing        
+Question 2: What will you do? 2. User Interface Mockups and Storyboard Sequences          
+Question 3: What is blocking you? Nothing yet         
+       
+Ilhamoddin Arbabzada        
+Question 1: What have you been doing? nothing        
+Question 2: What will you do? part1-story points(risk level)          
+Question 3: What is blocking you? N/A       
+          
+Jason Chang            
+Question 1: What have you been doing? Nothing           
+Question 2: What will you do? I will do the part 1: Product Backlog              
+Question 3: What is blocking you? Nothing                 
+           
+Eshaan Krishna         
+Question 1: What have you been doing? nothing         
+Question 2: What will you do? part3 - Object-Oriented Analysis         
+Question 3: What is blocking you? Nothing            
