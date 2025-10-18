@@ -1,14 +1,14 @@
 Zhouyi Yu, GitHub Username: Zhouyi-Yu   
 Jason Chang, github: zechen6-ship-it   
 Louis Lam, GitHub: LeeLawLam   
-Eshaan Krishna, GitHub Username: eshaankrishna
-Tianyang Ling, GitHub Username: hxuoc
-Ilhamoddin Arbabzada, GitHub Username: ilhamoddin
+Eshaan Krishna, GitHub Username: eshaankrishna      
+Tianyang Ling, GitHub Username: hxuoc       
+Ilhamoddin Arbabzada, GitHub Username: ilhamoddin       
 
-10/9/2025 	
-Zhouyi Yu
-Question 1: What have you been doing?	Nothing
-Question 2: What will you do?	I will do part 2. User Interface Mockups and Storyboard Sequences with Louis Lam.
+10/9/2025       	
+Zhouyi Yu       
+Question 1: What have you been doing?	Nothing         
+Question 2: What will you do?	I will do part 2. User Interface Mockups and Storyboard Sequences with Louis Lam.       
 Question 3: What is blocking you?	Nothing
 
 Tianyang
