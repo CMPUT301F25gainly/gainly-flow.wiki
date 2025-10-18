@@ -12,7 +12,7 @@ Question 1: What have you been doing?	Nothing
 Question 2: What will you do?	I will do part 2. User Interface Mockups and Storyboard Sequences with Louis Lam.       
 Question 3: What is blocking you?	Nothing        
                      
-Tianyang          
+Tianyang Ling          
 Question 1: What have you been doing? Nothing          
 Question 2: What will you do? I will do the part 3: Object-Oriented Analysis          
 Question 3: What is blocking you? Nothing             
