@@ -8,4 +8,5 @@ The figma link is https://www.figma.com/board/qBsqJkn4QywhxTTtnMK4OB/CRC-Card-Te
 
 <img width="1408" height="912" alt="Object-Oriented Analysis part 3" src="https://github.com/user-attachments/assets/d538bb2a-411b-4941-baec-c21711294216" />
 
+<img width="1416" height="928" alt="Object-Oriented Analysis part 4" src="https://github.com/user-attachments/assets/ed73e17e-bcd0-42fa-b000-4486b10eae24" />
 
