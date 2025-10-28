@@ -6,4 +6,4 @@ Tianyang Ling, GitHub Username: hxuoc
 Ilhamoddin Arbabzada, GitHub Username: ilhamoddin     
 
 Oct 22 2025      
-We will postpone our team meeting minutes to this Saturday(Oct 25th)
+We will postpone our team meeting minutes to this Saturday(Oct 27th)
